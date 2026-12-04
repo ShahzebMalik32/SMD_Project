@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:id="@+id/tvTitle" style="@style/PT.Title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/tvSubtitle" style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout style="@style/PT.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/lblA" style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:id="@+id/valA" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/boxB" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/lblB" style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:id="@+id/valB" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/boxC" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/lblC" style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:id="@+id/valC" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+        <Button android:id="@+id/btnAdd" style="@style/PT.Button" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="12dp" />
+        <EditText android:id="@+id/etSearch" style="@style/PT.Input" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Search description or category" android:inputType="text" android:maxLines="1" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+            <Spinner android:id="@+id/spCategory" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="4dp" android:background="@drawable/bg_input" />
+            <Spinner android:id="@+id/spSort" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginStart="4dp" android:background="@drawable/bg_input" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+            <Button android:id="@+id/btnMonth" style="@style/PT.ButtonOutline" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="4dp" android:text="Month" />
+            <Button android:id="@+id/btnDate" style="@style/PT.ButtonOutline" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:layout_marginEnd="4dp" android:text="Date" />
+            <Button android:id="@+id/btnClear" style="@style/PT.ButtonOutline" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="4dp" android:text="Clear" />
+        </LinearLayout>
+        <TextView android:id="@+id/tvFilteredTotal" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:layout_marginBottom="4dp" android:textSize="15sp" android:textColor="@color/mint" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/tvEmpty" style="@style/PT.Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="24dp" android:text="No transactions found." />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

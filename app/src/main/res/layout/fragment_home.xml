@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:id="@+id/tvGreeting" style="@style/PT.Title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout style="@style/PT.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+            <TextView style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TOTAL BALANCE" />
+            <TextView android:id="@+id/tvBalance" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="30sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="10dp">
+            <LinearLayout style="@style/PT.Card" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginEnd="5dp">
+                <TextView style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Income (this month)" />
+                <TextView android:id="@+id/tvIncome" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/mint" />
+            </LinearLayout>
+            <LinearLayout style="@style/PT.Card" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="5dp">
+                <TextView style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Expenses (this month)" />
+                <TextView android:id="@+id/tvExpense" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/red" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout style="@style/PT.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+            <TextView style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Remaining monthly budget" />
+            <TextView android:id="@+id/tvRemaining" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+            <Button android:id="@+id/btnAddIncome" style="@style/PT.Button" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:layout_marginEnd="5dp" android:text="+ Income" />
+            <Button android:id="@+id/btnAddExpense" style="@style/PT.ButtonOutline" android:layout_width="0dp" android:layout_height="52dp" android:layout_weight="1" android:layout_marginStart="5dp" android:text="+ Expense" />
+        </LinearLayout>
+        <TextView style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:layout_marginBottom="6dp" android:text="Recent transactions" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvRecent" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/tvEmpty" style="@style/PT.Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="24dp" android:text="No transactions yet. Add your first income or expense." />
+    </LinearLayout>
+</ScrollView>
