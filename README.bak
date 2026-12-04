@@ -1,0 +1,17 @@
+# PennyTrack – Personal Finance & Budget Tracker (Java + XML)
+
+Roll no: 23L-2506 · Course: Software for Mobile Devices (Fall 2026)
+
+## Run
+1. Create a Firebase project; enable **Authentication → Email/Password** and **Realtime Database**.
+2. Add an Android app with package `com.pennytrack.app`, download `google-services.json`, put it in `app/`.
+3. Realtime Database rules (each user can only touch their own data):
+```json
+{ "rules": { "users": { "$uid": { ".read": "auth != null && auth.uid === $uid", ".write": "auth != null && auth.uid === $uid" } } } }
+```
+4. Open the folder in Android Studio, sync Gradle, run.
+
+## Structure
+- Tabs: Home · Debit · Credit · Budget · Reports (TabLayout + ViewPager2, fragments share a `Bus` ViewModel so every screen refreshes on any change). Bell icon → Notifications.
+- `Repo` – per-user SQLite DB; every write is mirrored to `users/{uid}/{table}/{id}` in Firebase; `pull()` restores it on login from another device.
+- Charts: MPAndroidChart (income vs expenses, expense donut, 6-month trend, budget vs actual).

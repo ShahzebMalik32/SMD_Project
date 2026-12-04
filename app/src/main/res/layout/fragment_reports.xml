@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView style="@style/PT.Title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reports" />
+        <TextView style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your financial overview." />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="10dp">
+            <TextView android:id="@+id/btnPrev" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="‹" android:textColor="@color/text" android:textSize="26sp" />
+            <TextView android:id="@+id/tvMonth" style="@style/PT.Value" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" />
+            <TextView android:id="@+id/btnNext" android:layout_width="48dp" android:layout_height="48dp" android:gravity="center" android:text="›" android:textColor="@color/text" android:textSize="26sp" />
+        </LinearLayout>
+        <LinearLayout style="@style/PT.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Income" />
+                <TextView android:id="@+id/valIncome" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/mint" android:textSize="15sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Expenses" />
+                <TextView android:id="@+id/valExpense" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/red" android:textSize="15sp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView style="@style/PT.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Net savings" />
+                <TextView android:id="@+id/valNet" style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="15sp" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout style="@style/PT.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+            <TextView style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Income vs Expenses" android:textSize="15sp" />
+            <com.github.mikephil.charting.charts.BarChart android:id="@+id/chartIE" android:layout_width="match_parent" android:layout_height="220dp" android:layout_marginTop="8dp" />
+            <TextView android:id="@+id/eIE" style="@style/PT.Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="24dp" android:text="No data for this period." android:visibility="gone" />
+        </LinearLayout>
+        <LinearLayout style="@style/PT.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+            <TextView style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Expense Distribution" android:textSize="15sp" />
+            <com.github.mikephil.charting.charts.PieChart android:id="@+id/chartPie" android:layout_width="match_parent" android:layout_height="320dp" android:layout_marginTop="8dp" />
+            <TextView android:id="@+id/ePie" style="@style/PT.Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="24dp" android:text="No data for this period." android:visibility="gone" />
+        </LinearLayout>
+        <LinearLayout style="@style/PT.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+            <TextView style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Monthly Spending Trends (6 months)" android:textSize="15sp" />
+            <com.github.mikephil.charting.charts.LineChart android:id="@+id/chartLine" android:layout_width="match_parent" android:layout_height="220dp" android:layout_marginTop="8dp" />
+            <TextView android:id="@+id/eLine" style="@style/PT.Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="24dp" android:text="No data for this period." android:visibility="gone" />
+        </LinearLayout>
+        <LinearLayout style="@style/PT.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+            <TextView style="@style/PT.Value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Budget vs Actual" android:textSize="15sp" />
+            <com.github.mikephil.charting.charts.BarChart android:id="@+id/chartBva" android:layout_width="match_parent" android:layout_height="240dp" android:layout_marginTop="8dp" />
+            <TextView android:id="@+id/eBva" style="@style/PT.Label" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:padding="24dp" android:text="No data for this period." android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
